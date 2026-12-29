@@ -21,6 +21,7 @@ Le jeu n'est pas signé : Windows peut afficher un avertissement au premier lanc
 | Souris, molette | Regarder, distance |
 | E | Agir, parler |
 | I | Sac |
+| H | Manger |
 | M | Carte |
 | Clic gauche, F | Épée, rengainer |
 | Échap | Menu |
